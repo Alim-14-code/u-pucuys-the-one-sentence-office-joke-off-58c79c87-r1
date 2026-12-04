@@ -1,0 +1,1 @@
+Write one original one-sentence joke about office life (under 200 characters) and have main.py write it to /output/entry.txt for The One-Sentence Office Joke-Off on make.fun.
